@@ -11,5 +11,5 @@
 <br>
 
 <p align="center">
-  <img src="./assets/pixel_banner.gif" alt="" width="100%">
+  <img src="./assets/monument_banner.gif" alt="等距视差浮岛奇境：从底层数据晶核、中枢逻辑高塔与「小错」魔方，流向前端交互花园的全栈造物画卷" width="100%">
 </p>
